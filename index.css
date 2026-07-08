@@ -1,0 +1,40 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+* {
+  -webkit-font-smoothing: antialiased;
+}
+body {
+  @apply bg-[#050308] font-body text-ink;
+}
+::-webkit-scrollbar {
+  width: 0;
+}
+
+@layer components {
+  /* the core glass surface used across every module */
+  .glass {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+  }
+  .glass-hi {
+    background: rgba(255, 255, 255, 0.08);
+  }
+  .eyebrow {
+    @apply text-[11px] uppercase tracking-[2px] font-semibold text-faint;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
